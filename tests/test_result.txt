@@ -1,0 +1,33 @@
+測試日期：2026-12-09（程式內「今天」固定為 2026-12-09 星期三）
+執行指令：python test_final.py ..
+
+test_k01_order_not_enforced (__main__.FinalTest.test_k01_order_not_enforced) ... ok
+test_k02_same_slot_twice (__main__.FinalTest.test_k02_same_slot_twice) ... ok
+test_t01_login_and_hashed_password (__main__.FinalTest.test_t01_login_and_hashed_password) ... ok
+test_t02_lock_after_five_failures (__main__.FinalTest.test_t02_lock_after_five_failures) ... ok
+test_t03_absence_weekday_mismatch (__main__.FinalTest.test_t03_absence_weekday_mismatch) ... ok
+test_t04_register_absence_enrolled_only (__main__.FinalTest.test_t04_register_absence_enrolled_only) ... ok
+test_t05_stopped_course_hidden (__main__.FinalTest.test_t05_stopped_course_hidden) ... ok
+test_t06_require_lesson_record_setting (__main__.FinalTest.test_t06_require_lesson_record_setting) ... ok
+test_t07_date_rules (__main__.FinalTest.test_t07_date_rules) ... ok
+test_t08_makeup_after_absence_date (__main__.FinalTest.test_t08_makeup_after_absence_date) ... ok
+test_t09_invalid_slot (__main__.FinalTest.test_t09_invalid_slot) ... ok
+test_t10_full_slot (__main__.FinalTest.test_t10_full_slot) ... ok
+test_t11_capacity_setting (__main__.FinalTest.test_t11_capacity_setting) ... ok
+test_t12_special_date_closed (__main__.FinalTest.test_t12_special_date_closed) ... ok
+test_t13_book_success (__main__.FinalTest.test_t13_book_success) ... ok
+test_t14_double_booking (__main__.FinalTest.test_t14_double_booking) ... ok
+test_t15_cancel_booking (__main__.FinalTest.test_t15_cancel_booking) ... ok
+test_t16_attendance (__main__.FinalTest.test_t16_attendance) ... ok
+test_t17_no_show (__main__.FinalTest.test_t17_no_show) ... ok
+test_t18_cancel_absence (__main__.FinalTest.test_t18_cancel_absence) ... ok
+test_t19_teacher_links_absence (__main__.FinalTest.test_t19_teacher_links_absence) ... ok
+test_t20_teacher_courses (__main__.FinalTest.test_t20_teacher_courses) ... ok
+test_t21_add_course_and_enroll_class (__main__.FinalTest.test_t21_add_course_and_enroll_class) ... ok
+test_t22_delete_student_with_records_blocked (__main__.FinalTest.test_t22_delete_student_with_records_blocked) ... ok
+test_t23_report_and_excel_export (__main__.FinalTest.test_t23_report_and_excel_export) ... ok
+
+----------------------------------------------------------------------
+Ran 25 tests in 2.182s
+
+OK
