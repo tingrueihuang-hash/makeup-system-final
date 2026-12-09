@@ -1,0 +1,6 @@
+﻿course_id,subject,class_name,teacher_id,weekday,start_time,status
+C001,數學,國二A班,T001,星期一,19:00,active
+C002,英文,國二A班,T002,星期三,19:00,active
+C003,理化,國二A班,T001,星期六,10:00,active
+C004,數學,國三A班,T001,星期五,19:00,active
+C005,作文,國二A班,T002,星期四,19:00,stopped

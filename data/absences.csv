@@ -1,0 +1,13 @@
+﻿absence_id,student_id,course_id,lesson_date,lesson_id,reason,status
+AB001,S003,C001,2026-11-23,L001,生病,pending
+AB002,S003,C002,2026-11-25,,學校活動,pending
+AB003,S005,C003,2026-11-28,L002,家庭因素,booked
+AB004,S006,C003,2026-11-28,L002,家庭因素,booked
+AB005,S007,C003,2026-11-28,L002,家庭因素,booked
+AB006,S008,C003,2026-11-28,L002,家庭因素,booked
+AB007,S009,C003,2026-11-28,L002,家庭因素,booked
+AB008,S010,C003,2026-11-28,L002,家庭因素,booked
+AB009,S011,C003,2026-11-28,L002,家庭因素,booked
+AB010,S012,C003,2026-11-28,L002,家庭因素,booked
+AB011,S013,C003,2026-11-28,L002,家庭因素,booked
+AB012,S014,C003,2026-11-28,L002,家庭因素,booked
