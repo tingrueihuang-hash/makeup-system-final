@@ -1,0 +1,1 @@
+openpyxl>=3.0    # 選用：匯出 Excel 報表；未安裝時改匯出 CSV
